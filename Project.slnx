@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Speech-Manager-System/Project.vcxproj" Id="bebf48d0-b78b-4249-9b37-342200a28d20" />
+</Solution>
